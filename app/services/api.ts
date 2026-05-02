@@ -1,19 +1,19 @@
 import axios from 'axios';
 import { Note } from '../types/Note';
 
-const BASE_URL = "https://tutam-es-haikal-gifari-inzaghi-2406-swart.vercel.app/api";
+const BASE_URL = "https://tutam-es-haikal-gifari-inzaghi-2406-swart.vercel.app";
 
 export const registerUser = async (username: string, password: string) => {
-    const response = await axios.post(`${BASE_URL}/auth/register`, { username, password });
+    const response = await axios.post(`${BASE_URL}/api/auth/register`, { username, password });
     return response.data;
 };
 
 export const loginUser = async (username: string, password: string) => {
-    const response = await axios.post(`${BASE_URL}/auth/login`, { username, password });
+    const response = await axios.post(`${BASE_URL}/api/auth/login`, { username, password });
     return response.data;
 };
 
-const NOTES_URL = `${BASE_URL}/notes`;
+const NOTES_URL = `${BASE_URL}/api/notes`;
 
 export const getNotes = async (): Promise<Note[]> => {
     const response = await axios.get(NOTES_URL);
