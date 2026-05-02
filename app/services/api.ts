@@ -1,7 +1,6 @@
 import axios from 'axios';
 import { Note } from '../types/Note';
 
-const BASE_URL = "http://localhost:5000/api";
 const BASE_URL = "https://tutam-es-haikal-gifari-inzaghi-2406-swart.vercel.app//api";
 
 export const registerUser = async (username: string, password: string) => {
@@ -27,5 +26,6 @@ export const createNote = async (title: string, content: string): Promise<Note> 
 };
 
 export const deleteNote = async (id: string): Promise<void> => {
+    // Menghapus catatan berdasarkan ID
     await axios.delete(`${NOTES_URL}/${id}`);
 };
