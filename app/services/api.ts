@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { Note } from '../types/Note';
 
-const BASE_URL = "https://tutam-es-haikal-gifari-inzaghi-2406-swart.vercel.app//api";
+const BASE_URL = "https://tutam-es-haikal-gifari-inzaghi-2406-swart.vercel.app/api";
 
 export const registerUser = async (username: string, password: string) => {
     const response = await axios.post(`${BASE_URL}/auth/register`, { username, password });
