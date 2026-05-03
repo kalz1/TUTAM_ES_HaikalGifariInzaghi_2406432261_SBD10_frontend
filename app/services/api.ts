@@ -26,6 +26,5 @@ export const createNote = async (title: string, content: string): Promise<Note> 
 };
 
 export const deleteNote = async (id: string): Promise<void> => {
-    // Menghapus catatan berdasarkan ID
     await axios.delete(`${NOTES_URL}/${id}`);
 };
